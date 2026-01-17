@@ -1,4 +1,44 @@
 @presenceapp_HostAddress = http://localhost:5291
+@token = 
+
+# ============================================
+# AUTH ENDPOINTS
+# ============================================
+
+### Register - Create New User
+POST {{presenceapp_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "testuser@example.com",
+  "password": "Test@1234",
+  "fullName": "Test User"
+}
+
+### Login
+POST {{presenceapp_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "testuser@example.com",
+  "password": "Test@1234"
+}
+
+### Get Profile (Protected) - Gunakan token dari login/register
+GET {{presenceapp_HostAddress}}/api/auth/profile
+Authorization: Bearer {{token}}
+
+### Refresh Token
+POST {{presenceapp_HostAddress}}/api/auth/refresh
+Content-Type: application/json
+
+{
+  "refreshToken": "your-refresh-token-here"
+}
+
+# ============================================
+# OLD ENDPOINTS (kept for reference)
+# ============================================
 
 GET {{presenceapp_HostAddress}}/weatherforecast/
 Accept: application/json

@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace AttendanceService.Entities
+namespace presenceapp.Entities
 {
     [Table("attendances")]
     public class Attendance

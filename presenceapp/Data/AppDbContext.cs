@@ -1,7 +1,7 @@
-using AttendanceService.Entities;
+using presenceapp.Entities;
 using Microsoft.EntityFrameworkCore;
 
-namespace AttendanceService.Data
+namespace presenceapp.Data
 {
     public class AppDbContext : DbContext
     {

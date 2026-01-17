@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("presenceapp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04c39b31f159146410df770abbf4ab01fcb6a1a9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+758a753687ac315ef5a3512c202c3a4f08e08e8c")]
 [assembly: System.Reflection.AssemblyProductAttribute("presenceapp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("presenceapp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
