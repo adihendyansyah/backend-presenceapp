@@ -103,3 +103,4 @@ D:\PROJECTS\Sarastya\backend-presenceapp\presenceapp\obj\Debug\net8.0\refint\pre
 D:\PROJECTS\Sarastya\backend-presenceapp\presenceapp\obj\Debug\net8.0\presenceapp.pdb
 d:\PROJECTS\Sarastya\backend-presenceapp\presenceapp\obj\Debug\net8.0\presenceapp.genruntimeconfig.cache
 d:\PROJECTS\Sarastya\backend-presenceapp\presenceapp\obj\Debug\net8.0\ref\presenceapp.dll
+D:\PROJECTS\Sarastya\backend-presenceapp\presenceapp\obj\Debug\net8.0\presenceapp.sourcelink.json
